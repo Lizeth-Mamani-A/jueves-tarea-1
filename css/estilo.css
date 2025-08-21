@@ -1,0 +1,79 @@
+*{
+    margin: 0px;
+}.caja_1{
+    background-color: rgb(149, 68, 187);
+    color: aliceblue;
+    padding: 10px;
+}.caja_2{
+    background-color: rgb(70, 93, 168);
+    padding: 20px;
+}.caja_3{
+    background-color: aqua;
+    padding: 20px;
+}.caja_4{
+    background-color: aquamarine;
+    padding: 20px;
+}.caja_2-1{
+    background-color: black;
+    padding: 10px;
+    margin: 20px;
+    border: 5px;
+    border-style: dotted;
+    border-color: white;
+}.caja_2-2{
+    background-color: antiquewhite;
+    padding: 10px;
+    margin: 20px;
+    border: 15px;
+    border-style: solid;
+    border-color: blue;
+}.hijo31{
+    background-color: rgb(122, 54, 54);
+    padding: 20px;
+    margin: 2px;
+    border: 2px;
+    border-color: aliceblue;
+    border-style: solid;
+}.hijo32{
+    background-color: rgb(138, 32, 124);
+    padding: 20px;
+    margin: 2px;
+    border: 2px;
+    border-color: aliceblue;
+    border-style: solid;
+}.hijo33{
+    background-color: rgb(189, 105, 223);
+    padding: 20px;
+    margin: 2px;
+    border: 2px;
+    border-color: aliceblue;
+    border-style: solid;
+}.hijo41{
+    background-color: rgb(219, 41, 18);
+    padding: 20px;
+    margin: 2px;
+    border: 2px;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+    border-radius: 500px;
+}.hijo42{
+    background-color: rgb(211, 208, 13);
+    padding: 20px;
+    margin: 2px;
+    border: 2px;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+    border-radius: 500px;
+}.hijo43{
+    color: aliceblue;
+
+    background-color: rgb(7, 97, 27);
+    padding: 20px;
+    margin: 2px;
+    border: 2px;
+    border-color: rgb(0, 0, 0);
+    border-style: solid;
+    border-radius: 500px;
+}h5{
+    text-align: center;
+}
